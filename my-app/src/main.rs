@@ -3,6 +3,10 @@
 mod error;
 mod prelude;
 
-fn main() {
+fn main() -> color_eyre::Result<()> {
+    color_eyre::install()?;
+
     println!("Hello, world!");
+
+    Ok(())
 }

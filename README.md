@@ -8,6 +8,6 @@ Replace "my-app" Project wide with the new Project name and also rename the corr
 
 ## Adding a lib
 
-1. Run `cargo new --lib <lib_name>`
-2. Add it as a dependency for your Workspace `<lib_name> = { path = "<lib_name>" }`
-3. Include it like any other Workspace dependency
+1. Run `cargo new --lib <lib_name>` in the workspace root (it gets added to `members` automatically)
+2. Add it under `[workspace.dependencies]` in the root `Cargo.toml`: `<lib_name> = { path = "<lib_name>" }`
+3. Use it in a crate with `<lib_name>.workspace = true`

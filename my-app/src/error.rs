@@ -12,5 +12,5 @@ pub enum Error {
 
     /// For other predefined Errors
     #[error(transparent)]
-    IO(#[from] std::io::Error),
+    Io(#[from] std::io::Error),
 }

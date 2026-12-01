@@ -3,10 +3,7 @@
 	"tasks": [
 		{
 			"type": "cargo",
-			"command": "make",
-			"args": [
-				"build"
-			],
+			"command": "build",
 			"problemMatcher": [
 				"$rustc"
 			],
@@ -15,9 +12,9 @@
 		},
 		{
 			"type": "cargo",
-			"command": "make",
+			"command": "clippy",
 			"args": [
-				"clippy"
+				"--all-targets"
 			],
 			"problemMatcher": [
 				"$rustc"
@@ -26,10 +23,7 @@
 		},
 		{
 			"type": "cargo",
-			"command": "make",
-			"args": [
-				"test"
-			],
+			"command": "test",
 			"problemMatcher": [
 				"$rustc"
 			],
@@ -38,10 +32,7 @@
 		},
 		{
 			"type": "cargo",
-			"command": "make",
-			"args": [
-				"run"
-			],
+			"command": "run",
 			"problemMatcher": [
 				"$rustc"
 			],
